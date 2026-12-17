@@ -1,15 +1,26 @@
 # Abhishek Singh
 
-I build web applications and explore how databases and machine learning support real workflows.
+## Featured projects
 
-## Selected projects
+### [BidFlow](https://github.com/abhishek-szh/BidFlow) ? React, TypeScript, FastAPI, PostgreSQL
 
-| Project | What to explore |
-| --- | --- |
-| [BidFlow](https://github.com/abhishek-szh/BidFlow) | How concurrent freight bids affect supplier rankings and auction deadlines |
-| [StockFlow](https://github.com/abhishek-szh/StockFlow) | How a stock balance and its movement history stay consistent in PostgreSQL |
-| [AstraTrade AI](https://github.com/abhishek-szh/AstraTrade-AI) | How to replay simulated trades and compare strategy results |
-| [AI Resume Analyzer](https://github.com/abhishek-szh/AI-Resume-Analyzer) | How text similarity and skill coverage contribute to a resume match score |
-| [Herbamons](https://github.com/abhishek-szh/herbamons) | How a static storefront connects to server-side checkout functions |
+A freight auction where suppliers compete on price. PostgreSQL row locks keep rankings and deadlines consistent when bids arrive together.
 
-For a closer look at the database design, start with the [BidFlow architecture and ER diagram](https://github.com/abhishek-szh/BidFlow/blob/main/HLD.md).
+[Architecture and ER diagram](https://github.com/abhishek-szh/BidFlow/blob/main/HLD.md) ? [Concurrency tests](https://github.com/abhishek-szh/BidFlow/blob/main/test_app.py)
+
+### [AstraTrade AI](https://github.com/abhishek-szh/AstraTrade-AI) ? Python, React, machine learning
+
+A paper-trading workbench for NSE equities. Replay simulated trades, inspect fills and fees, and compare model signals with deterministic baselines.
+
+[Backtesting](https://github.com/abhishek-szh/AstraTrade-AI/blob/main/docs/backtesting.md) ? [Risk controls](https://github.com/abhishek-szh/AstraTrade-AI/blob/main/docs/risk-controls.md)
+
+### [StockFlow](https://github.com/abhishek-szh/StockFlow) ? React, FastAPI, PostgreSQL
+
+A warehouse inventory app that keeps stock balances and movement history in sync. Concurrent withdrawals cannot consume the same units twice.
+
+[Architecture](https://github.com/abhishek-szh/StockFlow/blob/main/ARCHITECTURE.md) ? [Database tests](https://github.com/abhishek-szh/StockFlow/blob/main/test_app.py)
+
+## More projects
+
+- [AI Resume Analyzer](https://github.com/abhishek-szh/AI-Resume-Analyzer) combines text similarity and skill coverage to compare a PDF resume with a job description.
+- [Herbamons](https://github.com/abhishek-szh/herbamons) connects a JavaScript product catalog to Netlify Functions and Razorpay checkout.
